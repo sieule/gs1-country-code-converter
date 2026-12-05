@@ -4,7 +4,7 @@ A simple, interactive web tool that identifies the country or GS1 Member Organiz
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://www.sieu.io.vn/github/gs1-country-code-converter](https://www.sieu.io.vn/github/gs1-country-code-converter)
+Check out the live demo: [https://sieu.io.vn/github/gs1-country-code-converter](https://sieu.io.vn/github/gs1-country-code-converter)
 
 ## ✨ Features
 
@@ -37,7 +37,7 @@ gs1-country-code-converter/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lemasieu/gs1-country-code-converter.git
+   git clone https://github.com/sieule/gs1-country-code-converter.git
    ```
 2. **Navigate to the project folder**
    ```bash
@@ -70,6 +70,25 @@ Contributions are welcome! Feel free to submit a Pull Request or open an Issue.
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
+
+### 🛠️ For Developers (How to add/edit translations)
+To add a new language or modify existing text:
+1. Open the `script.js` file.
+2. Locate the `DEFAULT_TRANSLATIONS` object.
+3. Add a new language key (e.g., `fr` for French) and provide the translations for all keys. 
+   *Example:*
+   ```javascript
+   const DEFAULT_TRANSLATIONS = {
+     vi: { /* ... */ },
+     en: { /* ... */ },
+     ja: { /* ... */ },
+     // Add new language here:
+     fr: {
+       page_title: "...",
+       // ... other keys
+     }
+   };
+   ```
 
 ## 📄 License
 
