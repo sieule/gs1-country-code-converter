@@ -4,7 +4,7 @@ A simple, interactive web tool that identifies the country or GS1 Member Organiz
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://sieu.io.vn/github/gs1-country-code-converter](https://sieu.io.vn/github/gs1-country-code-converter)
+Check out the live demo: [https://sieu.io.vn/github/gs1-country-code-converter/](https://sieu.io.vn/github/gs1-country-code-converter/)
 
 ## ✨ Features
 
